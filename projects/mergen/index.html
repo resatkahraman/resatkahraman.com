@@ -1,0 +1,41 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ece8de"><meta name="description" content="Bulut inference’a ihtiyaç duymadan, dil modelini mobil cihazın kendi donanımında çalıştırmayı hedefleyen offline AI asistanı.">
+<title>MERGEN AI — Reşat Kahraman</title><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css"><style>:root{--page-accent:#46dbef;}</style></head>
+<body><div class="noise"></div><div class="page-wipe"></div><div class="progress"><i></i></div><div class="cursor"></div><div class="cursor-ring"></div><header class="nav"><div class="wrap nav-inner">
+<a class="brand" data-transition href="../../"><span class="brandmark"><svg viewBox="0 0 56 56" aria-hidden="true">
+      <rect width="56" height="56" rx="5" fill="currentColor"/>
+      <path d="M13.5 43V13h12.2c7 0 11 3.7 11 9.5s-4 9.5-11 9.5H13.5M25.4 32 36.8 43" fill="none" stroke="var(--logo-ink,#ece8de)" stroke-width="4.3" stroke-linejoin="miter" stroke-linecap="square"/>
+      <path d="M31.5 30 43 13M31.5 30 44 43" fill="none" stroke="var(--logo-accent,#c8ff38)" stroke-width="4.3" stroke-linecap="square"/>
+    </svg></span><span>Reşat Kahraman</span></a>
+<nav class="nav-links"><a class="" data-transition href="../../">Ana Sayfa</a><a class="active" data-transition href="../../projects/">Projeler</a><a class="" data-transition href="../../about/">Hakkımda</a></nav>
+<a class="nav-contact" href="mailto:resat.kahraman@outlook.com">İletişim ↗</a></div></header>
+<main>
+<section class="case-hero" style="--accent:#46dbef">
+  <div class="wrap">
+    <div class="case-meta"><span>PROJECT / 02</span><span>On-device AI Assistant</span></div>
+    <h1 class="case-title">MERGEN AI</h1>
+    <div class="case-sub"><p>Bulut inference’a ihtiyaç duymadan, dil modelini mobil cihazın kendi donanımında çalıştırmayı hedefleyen offline AI asistanı.</p><div class="stackline">Flutter · Kotlin · JNI · C++ · llama.cpp · GGUF</div></div>
+  </div>
+</section>
+<div class="case-body">
+<section class="case-section"><div class="wrap case-grid"><div class="case-label reveal">01 / NE İŞE YARIYOR?</div><div class="case-copy">
+<h2 class="reveal">Projenin amacı.</h2><p class="big reveal">AI asistanlarının sürekli internet ve uzak sunucuya bağımlı olmasını azaltmak; mobil cihazda özel, yerel ve düşük bağımlılıklı inference deneyimi oluşturmak.</p></div></div></section>
+<section class="case-section"><div class="wrap case-grid"><div class="case-label reveal">02 / NASIL ÇALIŞIYOR?</div><div class="case-copy">
+<h2 class="reveal">Sistem akışı.</h2><p class="reveal">Flutter arayüzü Android tarafında Kotlin MethodChannel’a, oradan JNI üzerinden C++ native katmanına bağlanıyor. Native motor llama.cpp ile quantized GGUF modeli cihaz üzerinde yüklüyor ve cevap üretiyor.</p>
+<div class="flow reveal"><span>Flutter UI</span><i>→</i><span>Kotlin MethodChannel</span><i>→</i><span>JNI</span><i>→</i><span>C++ Native Engine</span><i>→</i><span>llama.cpp</span><i>→</i><span>GGUF Model</span></div>
+</div></div></section>
+<section class="case-section"><div class="wrap case-grid"><div class="case-label reveal">03 / ÖNE ÇIKANLAR</div><div class="case-copy">
+<h2 class="reveal">Temel yetenekler.</h2><div class="feature-grid">
+<article class="feature reveal"><b>01</b><h3>Offline inference</h3><p>Cevap üretimi cihaz üzerinde gerçekleşiyor.</p></article><article class="feature reveal"><b>02</b><h3>Native pipeline</h3><p>Flutter’dan C++ inference motoruna kadar gerçek native entegrasyon.</p></article><article class="feature reveal"><b>03</b><h3>Quantized models</h3><p>Mobil donanıma uygun quantized GGUF model kullanımı.</p></article><article class="feature reveal"><b>04</b><h3>Instrumentation</h3><p>Prompt, token ve toplam inference sürelerini ölçme.</p></article>
+</div></div></div></section>
+<section class="case-section"><div class="wrap case-grid"><div class="case-label reveal">04 / DURUM</div><div class="case-copy">
+<h2 class="reveal">Kısa teknik özet.</h2><div class="status reveal">
+<div class="status-item"><small>Durum</small><b>Prototip</b></div><div class="status-item"><small>Inference</small><b>On-device</b></div><div class="status-item"><small>Platform</small><b>Android</b></div><div class="status-item"><small>Ağ</small><b>Gerekmez</b></div>
+</div><div class="flow reveal"><span>Flutter</span><span>Kotlin</span><span>JNI</span><span>C++</span><span>llama.cpp</span><span>GGUF</span></div>
+</div></div></section>
+<a class="next-project" data-transition href="../prcast/"><div class="wrap next-inner"><div><small>SONRAKİ PROJE</small><h3>PRCAST SUITE</h3></div><span class="arrow">↗</span></div></a>
+</div></main><footer class="site-footer"><div class="wrap"><div class="footer-top">
+<a class="footer-email" href="mailto:resat.kahraman@outlook.com">resat.kahraman@outlook.com ↗</a>
+<div class="footer-links"><a href="https://github.com/resatkahraman" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+<div class="footer-bottom"><span>© 2026 Reşat Kahraman</span><span>resatkahraman.com</span></div></div></footer>
+<script src="../../assets/site.js"></script></body></html>
